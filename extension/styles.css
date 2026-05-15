@@ -1,0 +1,131 @@
+/* CareerVault floating panel — uses #cv-panel scope + !important sparingly
+   to resist host-page CSS leaking in. Kept simple, not pretty yet. */
+#cv-panel {
+  position: fixed !important;
+  top: 24px !important;
+  right: 24px !important;
+  width: 420px !important;
+  max-width: calc(100vw - 48px) !important;
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid #d0d0d0 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18) !important;
+  padding: 14px !important;
+  z-index: 2147483647 !important;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+#cv-panel * { box-sizing: border-box !important; }
+#cv-panel .cv-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-bottom: 8px !important;
+}
+#cv-panel .cv-title {
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+#cv-panel .cv-progress {
+  display: inline-block !important;
+  margin-left: 8px !important;
+  padding: 2px 6px !important;
+  background: #eef2ff !important;
+  color: #4c5db5 !important;
+  border-radius: 4px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+}
+#cv-panel .cv-skip {
+  background: #fff !important;
+  color: #666 !important;
+  border: 1px solid #d0d0d0 !important;
+}
+
+/* Autofill progress toast (separate from the per-field panel) */
+#cv-toast {
+  position: fixed !important;
+  top: 24px !important;
+  right: 24px !important;
+  max-width: 480px !important;
+  background: #111 !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  padding: 12px 16px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25) !important;
+  z-index: 2147483647 !important;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+#cv-toast strong { color: #fff !important; }
+#cv-toast .cv-toast-ok    { color: #4ade80 !important; }
+#cv-toast .cv-toast-warn  { color: #fbbf24 !important; }
+#cv-toast .cv-toast-muted { color: #9ca3af !important; }
+#cv-toast .cv-toast-err   { color: #f87171 !important; }
+#cv-panel .cv-x {
+  background: transparent !important;
+  border: none !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  color: #666 !important;
+  padding: 0 4px !important;
+}
+#cv-panel .cv-label {
+  display: block !important;
+  font-size: 11px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  color: #666 !important;
+  margin: 8px 0 4px !important;
+}
+#cv-panel textarea,
+#cv-panel input[type="text"] {
+  width: 100% !important;
+  padding: 8px !important;
+  border: 1px solid #d0d0d0 !important;
+  border-radius: 6px !important;
+  font: inherit !important;
+  resize: vertical !important;
+  background: #fafafa !important;
+  color: #111 !important;
+}
+#cv-panel input[type="text"] { resize: none !important; }
+#cv-panel textarea:focus,
+#cv-panel input[type="text"]:focus {
+  outline: 2px solid #4c8bff !important;
+  outline-offset: -1px !important;
+}
+#cv-panel .cv-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 8px 0 !important;
+}
+#cv-panel .cv-row-end {
+  justify-content: flex-end !important;
+}
+#cv-panel button {
+  padding: 6px 12px !important;
+  border: 1px solid #111 !important;
+  border-radius: 6px !important;
+  background: #111 !important;
+  color: #fff !important;
+  cursor: pointer !important;
+  font: inherit !important;
+}
+#cv-panel button:disabled {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+}
+#cv-panel .cv-save,
+#cv-panel .cv-insert {
+  background: #fff !important;
+  color: #111 !important;
+}
+#cv-panel .cv-status {
+  font-size: 12px !important;
+  color: #666 !important;
+}
+#cv-panel .cv-error {
+  color: #c0392b !important;
+}

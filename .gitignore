@@ -1,0 +1,27 @@
+# Secrets — never commit
+**/.env
+**/.env.local
+**/.env.*.local
+*.key
+*.pem
+
+# Dependencies
+**/node_modules/
+
+# Build artifacts
+build/
+dist/
+*.log
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+**/Build/
+
+# IDE
+.vscode/
+.idea/

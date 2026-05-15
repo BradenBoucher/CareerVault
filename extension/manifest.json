@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "CareerVault",
+  "version": "0.7.0",
+  "description": "Draft application answers using your personal context library.",
+  "permissions": ["contextMenus", "activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:7878/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CareerVault"
+  }
+}
